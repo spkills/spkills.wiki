@@ -5,6 +5,11 @@
 * http://klabgames.tech.blog.jp.klab.com/archives/pprof1-cpuprofile.html
 * https://www.slideshare.net/yuichironakazawa2/golang-profiling-77163552
 
+##
+
+* Webサーバー用のプロファイルのコードがあるのでそれを利用する。
+* デバッグ用のコードを仕込むとサーバーが立ち上がる。
+* 生成されたURLにアクセスしたり、pprofコマンドからアクセスすることでプロファイルを見たりとったりする。
 
 ## 手順
 
