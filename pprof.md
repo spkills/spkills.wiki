@@ -39,3 +39,7 @@ command
 go tool pprof http://127.0.0.1:54640/debug/pprof/profile
 ```
 
+#調査すること
+
+* コードの書き換え無しでプロファイルとれない？
+* 
