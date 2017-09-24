@@ -2,6 +2,7 @@
 
 ## ひとまずココ読む
 
+* https://golang.org/pkg/net/http/pprof/
 * http://klabgames.tech.blog.jp.klab.com/archives/pprof1-cpuprofile.html
 * https://www.slideshare.net/yuichironakazawa2/golang-profiling-77163552
 
