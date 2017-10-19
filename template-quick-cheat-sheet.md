@@ -3,6 +3,18 @@ https://golang.org/pkg/html/template/
 https://github.com/valyala/quicktemplate
 
 
+# structの考え方
+
+* qtpl側に構造体の定義をおいておく。
+* 呼び出し側で、構造体の中身を定義。
+* WriteHogePage(p)
+
+
+
+* qtpl側で他パッケージの構造体等を定義する際は {% import %}を忘れないように。特にmain等
+
+
+
 テンプレート内のfunction
 ```
 "sub": func(a, b int) int { return a - b },
